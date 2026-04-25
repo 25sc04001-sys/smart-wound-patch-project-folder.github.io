@@ -47,14 +47,13 @@ export default function QRPage() {
   };
 
   const stopScanner = async () => {
-    if (html5QrRef.current) {
-      try {
-        await html5QrRef.current.stop();
-        await html5QrRef.current.clear();
-      } catch { /* ignore */ }
-      html5QrRef.current = null;
-    }
+    const qr = html5QrRef.current;
+    html5QrRef.current = null;
     setScanning(false);
+    if (qr) {
+      try { await qr.stop(); } catch { /* ignore */ }
+      try { await qr.clear(); } catch { /* ignore */ }
+    }
   };
 
   const copyUrl = async () => {
