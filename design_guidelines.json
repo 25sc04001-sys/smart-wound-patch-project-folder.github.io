@@ -1,0 +1,69 @@
+{
+  "theme": "Light",
+  "archetype": "Archetype 1 (Organic & Earthy) blended with Medical Blue-Green",
+  "colors": {
+    "background": "#F8FAFC",
+    "surface": "#FFFFFF",
+    "primary": "#0D9488",
+    "primary_hover": "#0F766E",
+    "secondary": "#E0F2FE",
+    "secondary_text": "#0369A1",
+    "text_main": "#0F172A",
+    "text_muted": "#475569",
+    "border": "#E2E8F0",
+    "status_normal": "#10B981",
+    "status_alert": "#EAB308",
+    "status_critical": "#BE185D",
+    "sensor_ph": "#BE185D",
+    "sensor_bacterial": "#EAB308",
+    "sensor_hydrogel": "#06B6D4"
+  },
+  "typography": {
+    "fonts": {
+      "heading": "Outfit",
+      "body": "DM Sans"
+    },
+    "hierarchy": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl tracking-tight font-semibold text-slate-900",
+      "h2": "text-2xl sm:text-3xl lg:text-4xl tracking-tight font-medium text-slate-900",
+      "h3": "text-xl sm:text-2xl font-medium text-slate-900",
+      "body": "text-base leading-relaxed text-slate-600",
+      "small": "text-sm text-slate-500",
+      "label": "text-xs tracking-[0.2em] uppercase font-bold text-slate-400"
+    }
+  },
+  "spacing_and_layout": {
+    "container": "max-w-7xl mx-auto px-6 sm:px-8 lg:px-12",
+    "section_padding": "py-20 md:py-32",
+    "grid_bento": "grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8",
+    "card_padding": "p-8 md:p-10",
+    "radius": "rounded-3xl"
+  },
+  "components": {
+    "button_primary": "inline-flex items-center justify-center px-8 py-4 rounded-full bg-teal-600 text-white font-medium hover:bg-teal-700 transition-colors shadow-sm",
+    "button_secondary": "inline-flex items-center justify-center px-8 py-4 rounded-full bg-slate-100 text-slate-900 font-medium hover:bg-slate-200 transition-colors",
+    "card": "bg-white rounded-3xl border border-slate-200 shadow-sm hover:shadow-md transition-shadow",
+    "scan_area": "border-2 border-dashed border-teal-300 bg-teal-50/50 rounded-3xl p-12 flex flex-col items-center justify-center text-center cursor-pointer hover:bg-teal-50 transition-colors relative overflow-hidden",
+    "badge_normal": "bg-emerald-100 text-emerald-700 px-3 py-1 rounded-full text-sm font-medium",
+    "badge_alert": "bg-yellow-100 text-yellow-700 px-3 py-1 rounded-full text-sm font-medium",
+    "badge_critical": "bg-pink-100 text-pink-700 px-3 py-1 rounded-full text-sm font-medium"
+  },
+  "media": {
+    "hero_background": "https://images.unsplash.com/photo-1770320742520-99d616bba277?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzN8MHwxfHNlYXJjaHwyfHxhYnN0cmFjdCUyMGdsb3dpbmclMjBtZWRpY2FsfGVufDB8fHx8MTc3NzEyODIzM3ww&ixlib=rb-4.1.0&q=85",
+    "lab_abstract": "https://images.pexels.com/photos/6203473/pexels-photo-6203473.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "first_aid": "https://images.pexels.com/photos/5673523/pexels-photo-5673523.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "science_flask": "https://images.pexels.com/photos/7722958/pexels-photo-7722958.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "scientist": "https://images.pexels.com/photos/8442105/pexels-photo-8442105.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+  },
+  "icons": "lucide-react",
+  "instructions_to_main_agent": [
+    "Use Outfit for all headings and DM Sans for body text. Import them via Google Fonts.",
+    "Implement the 'Scan Patch' functionality interactively. Allow users to click to upload or simulate a scan, show a mock analyzing/loading state, and then display the result card (Normal/Alert/Critical).",
+    "Use the color logic strictly: Dark Pink (#BE185D) for Acidic (Infection), Dark Yellow (#EAB308) for Bacterial, Blue/Teal (#06B6D4) for Moisture/Temp alert.",
+    "Design the 'Learn the Patch' section using a bento grid. Each sensor (Anthocyanin, Curcumin, Hydrogel) should be a distinct card.",
+    "Include data-testid attributes on all interactive elements (buttons, inputs, scan areas) using kebab-case role-based names.",
+    "Ensure generous padding inside cards (p-8 to p-10) and rounded-3xl borders for a premium, friendly medical tech aesthetic.",
+    "Build the Team section (Aditi Singh, Ali Asgar Sakir Husain Anandwala, Anup Rajendra Tanwar, Bapat Vrinda Kedar, Chaudhari Dhruvikumari ShaileshBhai, Dixit Devanshi Hemkant) as a clean list or grid.",
+    "Make the website fully responsive and suitable for demonstration on tablets/mobile at an exhibition."
+  ]
+}
