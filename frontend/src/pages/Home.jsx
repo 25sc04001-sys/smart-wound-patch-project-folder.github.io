@@ -1,6 +1,8 @@
 import { Link } from "react-router-dom";
-import { ScanLine, BookOpen, Stethoscope, Activity, ShieldCheck, Sparkles, ArrowRight, Droplets, Thermometer, Microscope } from "lucide-react";
+import { ScanLine, BookOpen, Stethoscope, Activity, ShieldCheck, Sparkles, ArrowRight, Droplets, Thermometer, Microscope, PlayCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import VideoPlayer from "@/components/VideoPlayer";
+import { PROJECT_DESCRIPTION, PROJECT_USES } from "@/lib/projectInfo";
 
 export default function Home() {
   return (
@@ -96,6 +98,49 @@ export default function Home() {
                     </div>
                   </div>
                 </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* FEATURED VIDEO + PROJECT DESCRIPTION */}
+      <section className="py-20 lg:py-28 bg-gradient-to-b from-slate-50 to-white" data-testid="home-featured-video">
+        <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+          <div className="grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+            <div className="lg:col-span-7">
+              <VideoPlayer
+                src="/videos/trisense-demo.mp4"
+                title="TriSense Heal Patch — Project Demo"
+              />
+            </div>
+            <div className="lg:col-span-5">
+              <div className="inline-flex items-center gap-2 bg-teal-50 text-teal-700 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-[0.2em] mb-4">
+                <PlayCircle className="w-3.5 h-3.5" /> About the project
+              </div>
+              <h2 className="font-heading text-3xl lg:text-4xl font-medium text-slate-900 tracking-tight">
+                A bio-responsive patch that speaks color.
+              </h2>
+              <p className="mt-5 text-slate-700 leading-relaxed text-[15px]">
+                {PROJECT_DESCRIPTION.split("\n\n")[0]}
+              </p>
+              <div className="mt-6">
+                <div className="text-xs uppercase tracking-[0.2em] font-bold text-slate-400 mb-3">Designed for</div>
+                <div className="flex flex-wrap gap-2">
+                  {PROJECT_USES.map((tag) => (
+                    <span key={tag} className="px-3 py-1 rounded-full bg-white border border-teal-200 text-teal-700 text-xs font-medium">
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+              </div>
+              <div className="mt-8 flex gap-3">
+                <Button asChild className="rounded-full bg-teal-600 hover:bg-teal-700" data-testid="home-watch-demo-link">
+                  <Link to="/videos"><PlayCircle className="w-4 h-4 mr-2" /> Watch full demo</Link>
+                </Button>
+                <Button asChild variant="outline" className="rounded-full" data-testid="home-team-link">
+                  <Link to="/team">Read more →</Link>
+                </Button>
               </div>
             </div>
           </div>

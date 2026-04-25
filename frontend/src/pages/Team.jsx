@@ -1,4 +1,5 @@
 import { Users, Sparkles } from "lucide-react";
+import { PROJECT_DESCRIPTION, PROJECT_USES } from "@/lib/projectInfo";
 
 const members = [
   "Aditi Singh",
@@ -50,17 +51,23 @@ export default function Team() {
             <div className="text-xs uppercase tracking-[0.2em] font-bold text-teal-600">Project</div>
           </div>
           <h2 className="font-heading text-3xl font-medium text-slate-900">TriSense Heal Patch</h2>
-          <p className="mt-4 text-slate-700 leading-relaxed">
-            TriSense Heal Patch is a smart wound monitoring patch that uses
-            three color-changing biosensors — anthocyanin (pH), curcumin
-            (bacterial activity), and a hydrogel zone (moisture & temperature)
-            — to detect early signs of infection without needing invasive
-            tests. Together with this companion app, the patch turns a simple
-            phone photo into actionable wound-care insights, designed to be
-            affordable, accessible, and educational.
-          </p>
-          <div className="mt-6 flex flex-wrap gap-2">
-            {["Biosensors", "pH-sensitive", "Antibacterial", "Hydrogel", "Phone-readable"].map((tag) => (
+          <div className="mt-4 space-y-4 text-slate-700 leading-relaxed text-[15px]">
+            {PROJECT_DESCRIPTION.split("\n\n").map((para, i) => (
+              <p key={i}>{para}</p>
+            ))}
+          </div>
+          <div className="mt-6">
+            <div className="text-xs uppercase tracking-[0.2em] font-bold text-slate-400 mb-3">Applications</div>
+            <div className="flex flex-wrap gap-2">
+              {PROJECT_USES.map((tag) => (
+                <span key={tag} className="px-3 py-1 rounded-full bg-teal-50 text-teal-700 text-xs font-medium border border-teal-100">
+                  {tag}
+                </span>
+              ))}
+            </div>
+          </div>
+          <div className="mt-4 flex flex-wrap gap-2">
+            {["Biosensors", "pH-sensitive", "Antibacterial", "Hydrogel", "Phone-readable", "Biodegradable"].map((tag) => (
               <span key={tag} className="px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-medium">
                 {tag}
               </span>
